@@ -1,22 +1,9 @@
-import React, { useState, useCallback } from "react";
-import Child from "./Child";
+import Parent from "./components/Parent";
 
-function Parent() {
-  const [count, setCount] = useState(0);
-
-  const increment = useCallback(() => {
-    console.log("Childdagi funksiya ishladi");
-  }, []);
-
+export default function App() {
   return (
     <div>
-      <h2>Count: {count}</h2>
-
-      <button onClick={() => setCount(count + 1)}>Increment</button>
-
-      <Child onClick={increment} />
+      <Parent />
     </div>
   );
 }
-
-export default Parent;
